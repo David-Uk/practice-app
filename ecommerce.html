@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecommerce Layout</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f5f5f5;
+      }
+
+      /* HEADER */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        background: #fff;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #333;
+      }
+
+      /* HERO BANNER */
+      .hero {
+        background: #222 url("https://via.placeholder.com/1600x500")
+          center/cover;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 2rem;
+        font-weight: bold;
+        text-align: center;
+      }
+
+      /* MAIN LAYOUT */
+      .container {
+        display: flex;
+        padding: 20px;
+        gap: 20px;
+      }
+
+      /* SIDEBAR */
+      .sidebar {
+        width: 250px;
+        background: #fff;
+        padding: 20px;
+        height: fit-content;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      /* PRODUCT GRID */
+      .products {
+        flex: 1;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 20px;
+      }
+
+      .product {
+        background: #fff;
+        padding: 15px;
+        border-radius: 6px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+
+      .product img {
+        width: 100%;
+        border-radius: 4px;
+      }
+
+      .product button {
+        padding: 10px;
+        border: none;
+        background: #007bff;
+        color: #fff;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      /* RESPONSIVE (Flex-based) */
+      @media (max-width: 900px) {
+        .container {
+          flex-direction: column;
+        }
+
+        .sidebar {
+          width: 100%;
+          flex-direction: row;
+          justify-content: space-around;
+        }
+      }
+
+      @media (max-width: 600px) {
+        nav ul {
+          display: none;
+        }
+
+        header {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">ShopMate</div>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Cart</a></li>
+          <li><a href="#">Account</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">Welcome to ShopMate</section>
+
+    <main class="container">
+      <aside class="sidebar">
+        <h3>Categories</h3>
+        <a href="#">Electronics</a>
+        <a href="#">Fashion</a>
+        <a href="#">Accessories</a>
+        <a href="#">Home & Kitchen</a>
+        <a href="#">Sports</a>
+      </aside>
+
+      <section class="products">
+        <div class="product">
+          <img src="https://via.placeholder.com/200" />
+          <h3>Product A</h3>
+          <p>$19.99</p>
+          <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+          <img src="https://via.placeholder.com/200" />
+          <h3>Product B</h3>
+          <p>$29.99</p>
+          <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+          <img src="https://via.placeholder.com/200" />
+          <h3>Product C</h3>
+          <p>$39.99</p>
+          <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+          <img src="https://via.placeholder.com/200" />
+          <h3>Product D</h3>
+          <p>$49.99</p>
+          <button>Add to Cart</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
